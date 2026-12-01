@@ -960,15 +960,15 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -71.114787,
-     42.331932
+     -71.13999903008904,
+     42.342403366431704
     ]
    },
    "properties": {
     "org_id": "recUPSZjKGKypWfji",
     "name": "The Brookliner",
     "address": "5 Washington Street",
-    "city": "Brookline",
+    "city": "Boston",
     "sector": "Residential",
     "tma": "Allston-Brighton TMA"
    }
