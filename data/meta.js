@@ -1,1 +1,1 @@
-window.DATA_UPDATED = "2026-12-04";
+window.DATA_UPDATED = "2026-12-08";
