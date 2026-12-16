@@ -499,7 +499,7 @@
    "properties": {
     "org_id": "recCNg5hzyXbC73vx",
     "name": "Boston Landing",
-    "address": "20 Guest Street",
+    "address": "21 Guest Street",
     "city": "Boston",
     "sector": "Mixed-Use",
     "tma": "Allston-Brighton TMA"
@@ -571,7 +571,7 @@
    "properties": {
     "org_id": "reckxPPe8h4KraVgm",
     "name": "Brighton Landing Condominium",
-    "address": "1, 10, 15 Guest Street",
+    "address": "1-20 Guest Street",
     "city": "Boston",
     "sector": "Residential",
     "tma": "Allston-Brighton TMA"
